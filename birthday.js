@@ -40,7 +40,7 @@ gsap.registerPlugin({
 const BIRTHDAY_CONFIG = {
   name: "Gayu",
   birthday: "26/8/26",
-  photo: "./assets/sister.jpg",
+  photo: "/assets/sister.jpg",
   message: `to my lovely sister`,
 };
 
