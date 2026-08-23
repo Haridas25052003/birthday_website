@@ -991,7 +991,7 @@ if (reduceMotion){
     refreshRig(); 
     setDraw(0);
     // Auto-launch arrow after a short delay
-    gsap.delayedCall(0.8, autoFire);
+    //gsap.delayedCall(0.8, autoFire);
   });
   enter();
   replay.addEventListener('click', resetAll);
